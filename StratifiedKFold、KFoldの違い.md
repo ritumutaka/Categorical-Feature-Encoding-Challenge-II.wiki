@@ -1,0 +1,3 @@
+StratifiedKFoldでは、各Foldのtargetの分布が元のデータセットに近くなる。
+
+単にKFlod(Shuffle=True)でも良いが、データセットが十分に大きければ偏りづらくなるが、偏らないわけではない。
